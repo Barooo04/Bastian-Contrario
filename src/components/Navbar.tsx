@@ -142,6 +142,18 @@ export default function Navbar() {
           ))}
         </nav>
       </aside>
+
+      <a
+        href="https://www.thefork.it/ristorante/osteria-del-bastian-contrario-r352449"
+        target="_blank"
+        rel="noreferrer"
+        className="fixed right-4 bottom-6 z-[60] inline-flex items-center gap-2 rounded-full border border-white/70 bg-white px-5 py-2.5 text-sm font-semibold text-[#2f4423] shadow-lg transition-colors hover:bg-[#f2f2f2] md:hidden"
+      >
+        <Image src={logoThefork} alt="TheFork" width={72} height={18} />
+        <span className="inline-flex items-center rounded-full bg-red-600 px-2 py-0.5 text-xs font-bold text-white">
+          %
+        </span>
+      </a>
     </>
   );
 }
